@@ -10,7 +10,7 @@
 
 - Process modeling
 
-- Project Descriptions         
+- Project Descriptions ( a paragraph to 2 paragaphs)         
 -- SBDC        
 -- Julie (heuristic steps)      
 -- INSIGHT      
