@@ -20,9 +20,9 @@ Process models and how they compared...
 - Research Objects
 -- Research object profiles
 
--- SBDC
--- Julie (heuristic steps)
--- INSIGHT
+-- SBDC              
+-- Julie (heuristic steps)            
+-- INSIGHT             
 
 - Future work
 
