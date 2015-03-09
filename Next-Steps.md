@@ -9,3 +9,7 @@ Andrea + Katrina:
 
 Then:
 - decide how much we want to do with the research object stuff.
+
+Other notes:
+- going to keep trying to write in Markdown on Github
+- then use Markdown -> to latex and use asist template for references
